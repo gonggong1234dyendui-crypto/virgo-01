@@ -1,7 +1,6 @@
 {
   "product": "VIRGO-01",
-  "version": "1.2.0",
-  "status": "released",
-  "build": "6690d89ee09edfbd",
-  "notes": "网页及 Android 客户端更新：更快连接、后台语音、视频小窗与可恢复文件传输。Android 10+ 和当前系统 WebView；保留现有账号、聊天及专属主题。Windows 管理器无需重新安装。"
+  "version": "1.2.1",
+  "status": "verified",
+  "notes": "VIRGO-01 1.2.1 Web/PWA update: opening a conversation clears its badge while preserving visible read receipts; optional personal openings; automatic history pagination; optional encrypted local text snapshots; a one-time account-synced update introduction. Android APK remains v1.2.0."
 }

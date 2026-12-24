@@ -1,4 +1,4 @@
-VIRGO-01 v1.2.0 — bundled client software notices
+VIRGO-01 v1.2.1 — bundled client software notices
 
 ----------------------------------------
 
