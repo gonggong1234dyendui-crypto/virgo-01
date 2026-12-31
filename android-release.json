@@ -1,16 +1,16 @@
 {
   "product": "VIRGO-01",
   "status": "verified",
-  "version": "1.3.0",
-  "build": "57724a411565b8bc",
-  "url": "./VIRGO-01-1.3.0.apk",
-  "sha256": "4fb2e2d1de9a6349fef72f6062cf35cb24d0099594a514efb472c35df313a55f",
+  "version": "1.4.0",
+  "build": "86ace6cecbfd9d1c",
+  "url": "./VIRGO-01-1.4.0.apk",
+  "sha256": "5d3800290a8b3cd1c3c0d85564fd655a0f3b92557adca4622d3b58f877d080dd",
   "signingCertificateSha256": "0ee1fcbff0dd50ce12805ae1ecddbdc2bc2970af3b0b3620f10c2309a2e6020a",
-  "bytes": 4219463,
+  "bytes": 4231751,
   "packageName": "chat.virgo.client",
-  "versionCode": 13000,
+  "versionCode": 14000,
   "minSdk": 29,
   "targetSdk": 35,
   "minAndroid": 10,
-  "verifiedAt": "2026-12-31T14:00:28.063Z"
+  "verifiedAt": "2026-12-31T22:01:42.826Z"
 }
